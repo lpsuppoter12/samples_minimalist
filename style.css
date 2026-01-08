@@ -1,0 +1,200 @@
+/* Minimalist LP Styles (Shibue Style) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Noto+Sans+JP:wght@300;400;700&display=swap');
+
+:root {
+    --black: #000000;
+    --white: #FFFFFF;
+    --gray-light: #F2F2F2;
+    --gray-medium: #888888;
+    --transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    background-color: var(--white);
+    color: var(--black);
+    line-height: 1.6;
+    overflow-x: hidden;
+    letter-spacing: 0.05em;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* Animations */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: var(--transition);
+}
+
+.fade-in.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Header */
+header {
+    padding: 40px 0;
+    border-bottom: 1px solid var(--black);
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+}
+
+/* Hero */
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    font-weight: 300;
+    margin-bottom: 50px;
+}
+
+/* Sections */
+section {
+    padding: 120px 0;
+}
+
+.section-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.intro-text {
+    font-size: 2rem;
+    font-weight: 400;
+    max-width: 800px;
+}
+
+/* Grid */
+.method-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+    margin-top: 80px;
+}
+
+.method-item h3 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--black);
+}
+
+.method-item p {
+    font-size: 0.95rem;
+    font-weight: 300;
+    color: var(--gray-medium);
+}
+
+/* Big Image Placeholder */
+.visual-box {
+    width: 100%;
+    height: 600px;
+    background-color: var(--gray-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+.visual-box::after {
+    content: "less is _";
+    font-size: 2rem;
+    font-weight: 300;
+    letter-spacing: 0.5em;
+    opacity: 0.3;
+}
+
+/* Statement */
+.statement {
+    text-align: center;
+    padding: 150px 0;
+}
+
+.statement p {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* CTA */
+.cta-btn {
+    display: inline-block;
+    padding: 20px 60px;
+    background-color: var(--black);
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.cta-btn:hover {
+    background-color: #333;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    padding: 60px 0;
+    text-align: center;
+    font-size: 0.8rem;
+    border-top: 1px solid var(--gray-light);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .intro-text {
+        font-size: 1.5rem;
+    }
+
+    .method-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .visual-box {
+        height: 300px;
+    }
+
+    .statement p {
+        font-size: 1.8rem;
+    }
+}

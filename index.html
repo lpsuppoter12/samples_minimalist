@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINIMAL LIFE DESIGN | 強調のための削ぎ落とし</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Minimalism.</div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container fade-in">
+                <h1>強調こそが、<br>ミニマリズムの本質。</h1>
+                <p>1%の「大大大好き」を際立たせるために、<br>99%の不要を、手放す。</p>
+                <a href="#intro" class="cta-btn">CONCEPT</a>
+            </div>
+        </section>
+
+        <!-- Intro Section -->
+        <section id="intro">
+            <div class="container">
+                <span class="section-label fade-in">Introduction</span>
+                <p class="intro-text fade-in">
+                    あなたの部屋にあるモノの80%は、なくても困らないものです。<br>
+                    モノの奴隷を抜け出し、「生産」する側へ回りませんか。
+                </p>
+
+                <div class="method-grid">
+                    <div class="method-item fade-in">
+                        <h3>私服の制服化</h3>
+                        <p>毎日の迷いをゼロにする。自分を最も輝かせる「定番」を確立し、決断のリソースをクリエイティブへ注ぐ。</p>
+                    </div>
+                    <div class="method-item fade-in">
+                        <h3>4畳半の静寂</h3>
+                        <p>広さではなく「密度」で選ぶ。視覚的なノイズを極限まで排除した空間は、あなたの思考をどこまでもクリアにする。</p>
+                    </div>
+                    <div class="method-item fade-in">
+                        <h3>108の精鋭</h3>
+                        <p>数ではなく、愛。本当に愛せる108の持ち物だけで人生を再構成し、所有する喜びを本物に変える。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visual Section -->
+        <section style="padding: 0;">
+            <div class="visual-box fade-in"></div>
+        </section>
+
+        <!-- Statement -->
+        <section class="statement">
+            <div class="container">
+                <p class="fade-in">見栄を捨てて、自由になる。</p>
+                <p class="fade-in" style="font-weight: 300; opacity: 0.6;">財布を薄くして、心にゆとりを。</p>
+                <div style="margin-top: 60px;" class="fade-in">
+                    <a href="#" class="cta-btn">ライフスタイル診断を受ける</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Minimal Life Design Portfolio. Inspiration by sibu.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+
+</html>
